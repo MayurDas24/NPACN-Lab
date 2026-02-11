@@ -1,0 +1,4 @@
+google.com 142.250.183.196
+facebook.com 31.13.71.36
+mit.edu 18.9.22.69
+amazon.com 205.251.242.103
